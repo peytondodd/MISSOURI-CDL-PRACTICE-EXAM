@@ -1,0 +1,6 @@
+services:
+  cdl:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8185:80"
